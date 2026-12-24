@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**etowers777/etowers777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Emmanuel Towers 👋
 
-Here are some ideas to get you started:
+**IT Professional | Cybersecurity Graduate | Lifelong Tinkerer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I'm an IT professional with over 15 years of technical experience
+and a Bachelor of Science in Cybersecurity.
+
+My background includes endpoint management, hardware and software
+troubleshooting, network support, and Active Directory administration.
+I'm currently expanding my hands-on cybersecurity experience through
+home labs, security investigations, and technical projects.
+
+## Technical Skills
+
+- Active Directory
+- Windows Server
+- PowerShell and Python
+- Networking and Troubleshooting
+- FOG Imaging
+- Endpoint Support
+
+## Cybersecurity Tools
+
+- Splunk
+- Security Onion
+- Wireshark
+- OpenVAS
+- Kali Linux
+
+## Areas of Interest
+
+- Security Operations (SOC)
+- Incident Response & Threat Hunting
+- Vulnerability Management
+- Network Security
+- Governance, Risk & Compliance (GRC)
+
+## Current Projects
+
+- Cybersecurity Home Lab
+- Network Traffic Analysis
+- IT Troubleshooting & Automation
+
+## Education & Certifications
+
+- Bachelor of Science in Cybersecurity — 2026
+- ISC2 Certified in Cybersecurity (CC)
+
+## Let's Connect
+
+[LinkedIn – Emmanuel Torres](https://www.linkedin.com/in/emmanuel-torres-982b532a9/)
+
+*Always learning, always troubleshooting, always tinkering.*
